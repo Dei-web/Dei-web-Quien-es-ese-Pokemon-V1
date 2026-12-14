@@ -14,3 +14,10 @@ checkpoints/
 
 # Apuntes personales
 README_PERSONAL.md
+
+# Imágenes de entrenamiento y examen: pesan mucho y tienen derechos de autor
+data/downloads/
+data/train_images/
+data/exam_images/
+data/my_images/
+data/my_images_summary.csv
